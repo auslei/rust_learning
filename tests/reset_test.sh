@@ -2,14 +2,13 @@
 # Checks reset.sh on a throwaway copy, so your own lessons are never touched.
 set -u
 root="$(cd "$(dirname "$0")/.." && pwd)"
-box="$(mktemp -d)"
+box="$(mktemp -d)" && [ -n "$box" ] || { echo "No temp folder. Stopped." >&2; exit 1; }
 trap 'rm -rf "$box"' EXIT
 fails=0
 check() { if eval "$2"; then echo "ok   $1"; else echo "FAIL $1"; fails=1; fi; }
 
-cp "$root/reset.sh" "$box/" && cp -R "$root/templates" "$box/templates"
-cp -R "$box/templates/." "$box/"
-cd "$box" || exit 1
+cp "$root/reset.sh" "$box/" && cp -R "$root/templates" "$box/templates" &&
+  cp -R "$box/templates/." "$box/" && cd "$box" || exit 1
 t=01_foundations
 echo "my work" > $t/mine.txt
 

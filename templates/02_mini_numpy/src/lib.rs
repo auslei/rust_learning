@@ -1,9 +1,17 @@
-// Mini numpy. Work through the files in this order.
+// Mini numpy. Work through the files in this order:
+//
+// 1. array.rs     the array itself
+// 2. create.rs    array, matrix, zeros, ones, eye
+// 3. index.rs     get, set, [], reshape, transpose
+// 4. math.rs      + - *, scale, sum, mean
+// 5. rand.rs      random numbers
+// 6. matmul.rs    matrix multiplication, simple then fast
+//
 // Each `pub mod` line below loads the file with that name.
 
-pub mod array; //  step 1: the array itself
-pub mod create; // step 2: array, matrix, zeros, ones, eye
-pub mod index; //  step 3: get, set, [], reshape, transpose
-pub mod math; //   step 4: + - *, scale, sum, mean
+pub mod array;
+pub mod create;
+pub mod index;
+pub mod math;
 pub mod matmul;
-pub mod rand; //   step 5: random numbers // step 6: matrix multiplication, simple then fast
+pub mod rand;
