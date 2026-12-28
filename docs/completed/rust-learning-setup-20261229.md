@@ -2,6 +2,8 @@
 
 Status: approved 2026-12-29 (with two additions: Python equivalents, Rust setup in README)
 
+Outcome: shipped 2026-12-29. Two lessons, reset script and README, all criteria met.
+
 - **Motivation:** learn Rust by writing the code, and be able to wipe a topic and learn it again.
 - **Goal:** two lessons that compile when blank, a safe reset script, and a README that covers the basics.
 - **Usability:** open a file, read the comments, write the code, run it. Reset when it fades.
