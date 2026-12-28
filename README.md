@@ -1,5 +1,7 @@
 # Learning Rust
 
+> **This is a personal learning project.** I use it to teach myself Rust. It is not a library or a finished course, and the code may be incomplete or wrong while I learn.
+
 Small lessons for learning Rust by writing it. Each file tells you what to learn, shows the same idea in Python, and lists tasks. You write the code.
 
 When a topic fades, reset it and do it again.
