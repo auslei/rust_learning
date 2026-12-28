@@ -15,12 +15,12 @@ Status: approved 2026-12-29 (with two additions: Python equivalents, Rust setup 
 - Lesson 2 covers 1D and 2D `f64` arrays. Not included: broadcasting, other number types, threads.
 
 ## Acceptance criteria
-- [ ] Every lesson 1 file runs untouched.
-- [ ] Every lesson 2 test file fails on the blank lesson and passes against a throwaway solution.
-- [ ] `./reset.sh <topic>` resets only after `yes`; any other answer changes nothing.
-- [ ] An unknown topic gives an error and the list of topics.
-- [ ] Every exercise file has a Python equivalent.
-- [ ] README covers setup, compiling, running, testing, resetting and Jupyter.
+- [x] Every lesson 1 file runs untouched.
+- [x] Every lesson 2 test file fails on the blank lesson and passes against a throwaway solution.
+- [x] `./reset.sh <topic>` resets only after `yes`; any other answer changes nothing.
+- [x] An unknown topic gives an error and the list of topics.
+- [x] Every exercise file has a Python equivalent.
+- [x] README covers setup, compiling, running, testing, resetting and Jupyter.
 
 ## Sections
 1. Reset script and its test
